@@ -1,0 +1,35 @@
+[window]
+opacity = 0.6
+padding.x = 50
+padding.y = 40
+
+[colors]
+transparent_background_colors = true
+
+[colors.primary]
+background = "#000000"
+foreground = "#e7d2cc"
+
+[colors.normal]
+black   = "#000000"
+red     = "#a76372"
+green   = "#bb6c71"
+yellow  = "#ac635c"
+blue    = "#ba714e"
+magenta = "#a46b42"
+cyan    = "#af793f"
+white   = "#e7d2cc"
+
+[colors.bright]
+black   = "#686163"
+red     = "#d88094"
+green   = "#df7e85"
+yellow  = "#dd8178"
+blue    = "#dd8458"
+magenta = "#d38b56"
+cyan    = "#d18e45"
+white   = "#f8ebe8"
+
+[colors.cursor]
+text   = "#000000"
+cursor = "#e7d2cc"
